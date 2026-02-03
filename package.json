@@ -1,0 +1,12 @@
+{
+  "name": "hello-world-express",
+  "version": "1.0.0",
+  "description": "A simple Hello World app with Node.js and Express",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0"
+  }
+}
